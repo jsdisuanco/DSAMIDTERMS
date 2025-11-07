@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz 3</title>
+
+</head>
+<body>
+  <header>
+    <h1>How to setup Git and link GitHub account</h1>
+  </header>
+  <nav>
+
+  </nav>
+  <main>
+  
+    <section id="Install">
+      <h2>How to install Git and GitHub</h2>
+      <ol>
+      <li>To begin, visit the official Git website at https://git-scm.com/.
+<li>Navigate to the Downloads section and select the installer appropriate for your operating system. <li>Choose the Standalone Installer, download it, and complete the installation process.
+<li>Once installed, open your file manager and right-click to confirm that Git has been successfully integrated. <li>You may also create a simple file to test it.
+<li>After creating your HelloWorld.html file, open Git Bash and enter the following commands to configure your Git environment</li>
+       <ul> 
+      <li> <code> git config --global user.name "Your Name"
+      <li> git config --global user.email ""you@youraddress.com""
+      <li> git config --global push.default matching
+      <li> git config --global alias.co checkout
+      <li> git init</code>
+     </ul>
+      <li>Ensure that all information matches your GitHub account credentials accurately.
+Next, run the following commands to initialize your repository and push your first commit:
+
+      <li> Copy the text seen on your page and paste inside VS code git, Refer to command below :</li>
+      <ul> <li> <code>git init
+      <li> git add README.md
+      <li> git commit -m "first commit"
+      <li> git branch -M main
+      <li> git remote add origin https://github.com/jsdisuanco/DSAMIDTERMS
+      <li> git push -u origin main </code>
+      </ul> <li> Note: The file README.md must be added before running these commands.
+Once complete, refresh your GitHub page to confirm that your files have been successfully uploaded.
+
+      </ol>
+ <section id="Importing"><h2>Quick Tip:</h2><ol>
+      <ul><li>You can easily access your repository from anywhere by running:
+git clone https://github.com/jsdisuanco/DSAMIDTERMS
+</ul>
+      
+      </section>
+      
+      <section id="Sync"><h2>Setting Up GitHub
+</h2><ol>
+      <li>Go to https://github.com/ and sign up or log in using your school email address.
+<li>Create a new repository and name it CMPEMidterms. Set it to Public view.
+<li>After creation, GitHub will provide a section labeled “Create a new repository on the command line.” You can follow these instructions directly if needed.
+<li>Once your files are uploaded, you can conveniently review and compile them within your repository. Finally, verify that all files are synchronized and up to date.
+ </section>
+
+  <section id="Sync"><h2>Setting Up Visual Studio Code
+</h2><ol>
+      <li>Visit https://code.visualstudio.com/ and download the version suited to your operating system. <li>Install the software, then sync it with your GitHub account.
+<li>Create a new folder to store and compile your project files.
+<li>To quickly access the Command Prompt, press Ctrl + A on the name bar above, rename it to cmd, and type:
+code .
+<li>This will open Visual Studio Code. Double-check that everything is correctly linked to your GitHub repository.
+<li>From the Terminal menu, select Add Command Prompt, enable Auto Save, and install useful extensions such as Conventional Commits and Source Control.
+<li>Try creating a simple HTML file (e.g., HelloWorld.html) to test your setup.
+<li>Use Source Control to track any changes, stage your updates, and push them to GitHub. Click the commit icon to record your changes and synchronize them. Refresh your repository on GitHub to verify that everything has been uploaded successfully.
+
+      
+  </main>
+</body>
+</html>
